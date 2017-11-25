@@ -5,5 +5,5 @@ Spring Boot, Gradle
 Angular
 
 ### 3D Rendering:
-tree.js
+three.js
 
